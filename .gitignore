@@ -1,0 +1,9 @@
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+music-play/music_player
+.vscode/
+.DS_Store
+Thumbs.db
